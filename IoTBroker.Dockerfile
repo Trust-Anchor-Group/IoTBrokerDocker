@@ -540,6 +540,10 @@ ARG BROKER_REVIEW_BDATE
 ENV BROKER_REVIEW_BDATE="false"
 LABEL env.BROKER_REVIEW_BDATE="If birth date is required in a peer review (true or 1), or not (false or 0)."
 
+ARG BROKER_REVIEW_WHITELIST
+ENV BROKER_REVIEW_WHITELIST=""
+LABEL env.BROKER_REVIEW_WHITELIST="White-listed JIDs and/or Legal IDs allowed to perform peer review, separated by commas. If no white-list is provided, any user with the required privilege can perform peer review."
+
 ARG BROKER_RELAY_USE
 ENV BROKER_RELAY_USE="false"
 LABEL env.BROKER_RELAY_USE="If an SMTP relay server is to be used (true or 1), or if the broker should connect to the recipient mail exchange directly (false or 0)."
