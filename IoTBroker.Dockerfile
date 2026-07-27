@@ -604,6 +604,58 @@ ARG BROKER_FIREBASE_APP_ID
 ENV BROKER_FIREBASE_APP_ID=""
 LABEL env.BROKER_FIREBASE_APP_ID="Firebase App ID (Web Push)"
 
+ARG BROKER_NOT_ACCOUNT_CREATED
+ENV BROKER_NOT_ACCOUNT_CREATED="true"
+LABEL env.BROKER_NOT_ACCOUNT_CREATED="`true` or `1` if a notification should be sent when a new account is created."
+
+ARG BROKER_NOT_ACCOUNT_DELETED
+ENV BROKER_NOT_ACCOUNT_DELETED="true"
+LABEL env.BROKER_NOT_ACCOUNT_DELETED="`true` or `1` if a notification should be sent when a new account is deleted."
+
+ARG BROKER_NOT_LEGAL_ID_RECEIVED
+ENV BROKER_NOT_LEGAL_ID_RECEIVED="true"
+LABEL env.BROKER_NOT_LEGAL_ID_RECEIVED="`true` or `1` if a notification should be sent when a new a Legal ID application is received."
+
+ARG BROKER_NOT_OTHER_LEGAL_IDS
+ENV BROKER_NOT_OTHER_LEGAL_IDS="true"
+LABEL env.BROKER_NOT_OTHER_LEGAL_IDS="`true` or `1` if a notification should be sent for every existing valid Legal ID that exists when a new Legal ID application is received."
+
+ARG BROKER_NOT_PEER_REVIEW_APPROVED
+ENV BROKER_NOT_PEER_REVIEW_APPROVED="true"
+LABEL env.BROKER_NOT_PEER_REVIEW_APPROVED="`true` or `1` if a notification should be sent when a peer review of a Legal ID has been approved."
+
+ARG BROKER_NOT_LEGAL_ID_AUTO_APPROVED
+ENV BROKER_NOT_LEGAL_ID_AUTO_APPROVED="true"
+LABEL env.BROKER_NOT_LEGAL_ID_AUTO_APPROVED="`true` or `1` if a notification should be sent when a Legal ID application has been automatically approved."
+
+ARG BROKER_NOT_LEGAL_ID_AUTO_REJECTED
+ENV BROKER_NOT_LEGAL_ID_AUTO_REJECTED="true"
+LABEL env.BROKER_NOT_LEGAL_ID_AUTO_REJECTED="`true` or `1` if a notification should be sent when a Legal ID application has been automatically rejected."
+
+ARG BROKER_NOT_CONTRACT_PROPOSAL_RECEIVED
+ENV BROKER_NOT_CONTRACT_PROPOSAL_RECEIVED="true"
+LABEL env.BROKER_NOT_CONTRACT_PROPOSAL_RECEIVED="`true` or `1` if a notification should be sent when a contract proposal has been received."
+
+ARG BROKER_NOT_ACCOUNT_RECOVERY_REQUEST
+ENV BROKER_NOT_ACCOUNT_RECOVERY_REQUEST="true"
+LABEL env.BROKER_NOT_ACCOUNT_RECOVERY_REQUEST="`true` or `1` if a notification should be sent when an account recovery request has been received."
+
+ARG BROKER_NOT_API_KEY_CREATED
+ENV BROKER_NOT_API_KEY_CREATED="true"
+LABEL env.BROKER_NOT_API_KEY_CREATED="`true` or `1` if a notification should be sent when an API key has been created."
+
+ARG BROKER_NOT_FEEDBACK_RECEIVED
+ENV BROKER_NOT_FEEDBACK_RECEIVED="true"
+LABEL env.BROKER_NOT_FEEDBACK_RECEIVED="`true` or `1` if a notification should be sent when feedback has been received."
+
+ARG BROKER_NOT_ACCOUNT_REQUESTED
+ENV BROKER_NOT_ACCOUNT_REQUESTED="true"
+LABEL env.BROKER_NOT_ACCOUNT_REQUESTED="`true` or `1` if a notification should be sent when an account has been requested."
+
+ARG BROKER_NOT_API_KEY_REQUESTED
+ENV BROKER_NOT_API_KEY_REQUESTED="true"
+LABEL env.BROKER_NOT_API_KEY_REQUESTED="`true` or `1` if a notification should be sent when an API key has been requested."
+
 COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.IoTGateway.Svc.Linux.manifest", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/createdump", \
@@ -984,6 +1036,15 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Layout.Layout2D.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Layout.Layout2D.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Layout.Layout2D.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Content.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Content.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Content.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Events.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Events.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Events.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Files.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Files.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Mcp.Files.xml", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Cluster.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Cluster.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Cluster.xml", \
@@ -1005,6 +1066,12 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.JsonRpc.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.JsonRpc.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.JsonRpc.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.Mcp.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.Mcp.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.Mcp.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.OAuth.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.OAuth.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.HTTP.OAuth.xml", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Modbus.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Modbus.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.Modbus.xml", \
@@ -1816,6 +1883,7 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/MarkdownEditor.md", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/GlobalComponents.js", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Master.md", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/MasterOAuth.md", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/Prompt.js", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/Prompt.md", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/PromptPopup.md", \
@@ -1950,6 +2018,7 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/MarkdownEditor.md", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/GlobalComponents.js", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Master.md", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/MasterOAuth.md", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/Prompt.js", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/Prompt.md", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/PromptPopup.md", \
@@ -2287,6 +2356,8 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/Settings/XMPP.md", \
 	"Neuro-Ledger/Waher.Service.NeuroLedger/bin/Release/netstandard2.1/Root/Settings/Ledger.js", \
 	"Neuro-Ledger/Waher.Service.NeuroLedger/bin/Release/netstandard2.1/Root/Settings/Ledger.md", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Settings/BrokerNotifications.js", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Settings/BrokerNotifications.md", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Settings/DNS.js", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Settings/DNS.md", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Settings/EditSecurity.md", \
@@ -2343,6 +2414,8 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Root/Settings/XMPP.md", \
 	"Neuro-Ledger/Waher.Service.NeuroLedger/bin/Release/netstandard2.1/Root/Settings/Ledger.js", \
 	"Neuro-Ledger/Waher.Service.NeuroLedger/bin/Release/netstandard2.1/Root/Settings/Ledger.md", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Settings/BrokerNotifications.js", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Settings/BrokerNotifications.md", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Settings/DNS.js", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Settings/DNS.md", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Settings/EditSecurity.md", \
