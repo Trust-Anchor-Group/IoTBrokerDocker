@@ -1919,6 +1919,7 @@ COPY [ \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Accounts.ws", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/ads.txt", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Agent.js", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Agent.Reports.js", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Agent.Things.js", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/ApiKey.md", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/ApiKey.ws", \
@@ -2054,6 +2055,7 @@ COPY [ \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Accounts.ws", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/ads.txt", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Agent.js", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Agent.Reports.js", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/Agent.Things.js", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/ApiKey.md", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Root/ApiKey.ws", \
