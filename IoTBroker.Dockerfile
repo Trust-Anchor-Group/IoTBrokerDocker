@@ -1089,7 +1089,7 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.PeerToPeer.xml", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.SASL.dll", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.SASL.pdb", \
-	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.SASL.xml", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.SASL.xml", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.SMTP.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.SMTP.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.SMTP.xml", \
@@ -1501,20 +1501,33 @@ COPY [ \
 	"Neuro-Ledger/Waher.Service.NeuroLedger/bin/Release/netstandard2.1/Waher.Persistence.NeuroLedger.dll", \
 	"Neuro-Ledger/Waher.Service.NeuroLedger/bin/Release/netstandard2.1/Waher.Service.NeuroLedger.dll", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Service.IoTBroker.Linux.manifest", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/EDaler.dll", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/EDaler.pdb", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/EDaler.xml", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Mcp.Payments.dll", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Mcp.Payments.pdb", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Mcp.Payments.xml", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.DNS.HTTPS.dll", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.DNS.HTTPS.pdb", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.DNS.HTTPS.xml", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.FTP.Server.dll", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.FTP.Server.pdb", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.FTP.Server.xml", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.HTTP.Firebase.dll", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.HTTP.Firebase.pdb", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.HTTP.Firebase.xml", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.SMTP.Server.dll", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.SMTP.Server.pdb", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.SMTP.Server.xml", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.XMPP.Server.dll", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.XMPP.Server.pdb", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.XMPP.Server.xml", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Paiwise.dll", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Paiwise.pdb", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Paiwise.xml", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Service.IoTBroker.dll", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Service.IoTBroker.pdb", \
+	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Service.IoTBroker.xml", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/DNSBL.xml", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/HoneyPotResources.txt", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/ISO-3166-1.xml", \
