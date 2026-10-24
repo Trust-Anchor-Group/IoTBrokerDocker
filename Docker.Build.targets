@@ -1,0 +1,12 @@
+<Project>
+  <!-- Imported after project definitions by the SDK. Keep source-generation
+       hooks on other projects, but omit local gateway installation and source
+       swapping on deployment projects. Docker uses the checked-out sources. -->
+  <Import Project="Docker.SkipInstall.targets"
+          Condition="'$(MSBuildProjectName)' == 'Waher.IoTGateway' Or
+                     '$(MSBuildProjectName)' == 'Waher.IoTGateway.Resources' Or
+                     '$(MSBuildProjectName)' == 'Waher.Service.IoTBroker' Or
+                     '$(MSBuildProjectName)' == 'Waher.Service.NeuroLedger' Or
+                     '$(MSBuildProjectName)' == 'TAG.Theme.Light' Or
+                     $([System.String]::Copy('$(MSBuildProjectName)').StartsWith('Waher.Theme.'))" />
+</Project>
