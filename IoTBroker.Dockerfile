@@ -1109,9 +1109,9 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.PeerToPeer.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.PeerToPeer.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.PeerToPeer.xml", \
-	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.SASL.dll", \
-	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.SASL.pdb", \
-	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/Waher.Networking.SASL.xml", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.SASL.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.SASL.pdb", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.SASL.xml", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.SMTP.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.SMTP.pdb", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/Waher.Networking.SMTP.xml", \
