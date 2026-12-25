@@ -704,6 +704,7 @@ COPY [ \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/netstandard.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/WindowsBase.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/DnsClient.dll", \
+	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/libSkiaSharp.so", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/MongoDB.Bson.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/MongoDB.Driver.dll", \
 	"IoTGateway/Waher.IoTGateway.Svc/bin/Release/PublishOutputLinux/MySqlConnector.dll", \
@@ -1463,6 +1464,10 @@ COPY [ \
 	"IoTGateway/Utilities/Waher.Utility.Asn1ToCSharp/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.Asn1ToCSharp.dll", \
 	"IoTGateway/Utilities/Waher.Utility.Asn1ToCSharp/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.Asn1ToCSharp.deps.json", \
 	"IoTGateway/Utilities/Waher.Utility.Asn1ToCSharp/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.Asn1ToCSharp.runtimeconfig.json", \
+	"IoTGateway/Utilities/Waher.Utility.CodeStat/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.CodeStat", \
+	"IoTGateway/Utilities/Waher.Utility.CodeStat/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.CodeStat.dll", \
+	"IoTGateway/Utilities/Waher.Utility.CodeStat/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.CodeStat.deps.json", \
+	"IoTGateway/Utilities/Waher.Utility.CodeStat/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.CodeStat.runtimeconfig.json", \
 	"IoTGateway/Utilities/Waher.Utility.Csp/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.Csp", \
 	"IoTGateway/Utilities/Waher.Utility.Csp/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.Csp.dll", \
 	"IoTGateway/Utilities/Waher.Utility.Csp/bin/Release/PublishOutputLinux/linux-x64/Waher.Utility.Csp.deps.json", \
@@ -1561,6 +1566,17 @@ COPY [ \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/SPF.xml", \
 	"IoTBroker/Waher.Service.IoTBroker/bin/Release/netstandard2.1/StopWords.xml", \
 	"IoTBroker/Themes/TAG.Theme.Light/bin/Release/netstandard2.0/TAG.Theme.Light.manifest", \
+	"IoTBroker/Themes/TAG.Theme.Dark/bin/Release/netstandard2.0/TAG.Theme.Dark.manifest", \
+	"IoTBroker/Themes/TAG.Theme.Blueprint/bin/Release/netstandard2.0/TAG.Theme.Blueprint.manifest", \
+	"IoTBroker/Themes/TAG.Theme.CoralReef/bin/Release/netstandard2.0/TAG.Theme.CoralReef.manifest", \
+	"IoTBroker/Themes/TAG.Theme.Lighthouse/bin/Release/netstandard2.0/TAG.Theme.Lighthouse.manifest", \
+	"IoTBroker/Themes/TAG.Theme.NorthernLights/bin/Release/netstandard2.0/TAG.Theme.NorthernLights.manifest", \
+	"IoTBroker/Themes/TAG.Theme.Parchment/bin/Release/netstandard2.0/TAG.Theme.Parchment.manifest", \
+	"IoTBroker/Themes/TAG.Theme.Atlas/bin/Release/netstandard2.0/TAG.Theme.Atlas.manifest", \
+	"IoTBroker/Themes/TAG.Theme.CircuitBoard/bin/Release/netstandard2.0/TAG.Theme.CircuitBoard.manifest", \
+	"IoTBroker/Themes/TAG.Theme.SpiceMarket/bin/Release/netstandard2.0/TAG.Theme.SpiceMarket.manifest", \
+	"IoTBroker/Themes/TAG.Theme.Orchid/bin/Release/netstandard2.0/TAG.Theme.Orchid.manifest", \
+	"IoTBroker/Themes/TAG.Theme.Corkboard/bin/Release/netstandard2.0/TAG.Theme.Corkboard.manifest", \
 	"/opt/IoTGateway/"]
 
 COPY [ \
@@ -2916,11 +2932,151 @@ COPY [ \
 	"IoTBroker/Themes/TAG.Theme.Light/bin/Release/netstandard2.0/Root/Themes/TagLight/TagLight.png", \
 	"/opt/IoTGateway/Root/Themes/TagLight/"]
 
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Dark/bin/Release/netstandard2.0/Root/Themes/TagDark/TagDark.xml", \
+	"IoTBroker/Themes/TAG.Theme.Dark/bin/Release/netstandard2.0/Root/Themes/TagDark/TagDark.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Dark/bin/Release/netstandard2.0/Root/Themes/TagDark/TagDark.png", \
+	"/var/lib/temp/Root/Themes/TagDark/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Dark/bin/Release/netstandard2.0/Root/Themes/TagDark/TagDark.xml", \
+	"IoTBroker/Themes/TAG.Theme.Dark/bin/Release/netstandard2.0/Root/Themes/TagDark/TagDark.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Dark/bin/Release/netstandard2.0/Root/Themes/TagDark/TagDark.png", \
+	"/opt/IoTGateway/Root/Themes/TagDark/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Blueprint/bin/Release/netstandard2.0/Root/Themes/Blueprint/Blueprint.xml", \
+	"IoTBroker/Themes/TAG.Theme.Blueprint/bin/Release/netstandard2.0/Root/Themes/Blueprint/Blueprint.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Blueprint/bin/Release/netstandard2.0/Root/Themes/Blueprint/Blueprint.png", \
+	"/var/lib/temp/Root/Themes/Blueprint/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Blueprint/bin/Release/netstandard2.0/Root/Themes/Blueprint/Blueprint.xml", \
+	"IoTBroker/Themes/TAG.Theme.Blueprint/bin/Release/netstandard2.0/Root/Themes/Blueprint/Blueprint.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Blueprint/bin/Release/netstandard2.0/Root/Themes/Blueprint/Blueprint.png", \
+	"/opt/IoTGateway/Root/Themes/Blueprint/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.CoralReef/bin/Release/netstandard2.0/Root/Themes/CoralReef/CoralReef.xml", \
+	"IoTBroker/Themes/TAG.Theme.CoralReef/bin/Release/netstandard2.0/Root/Themes/CoralReef/CoralReef.cssx", \
+	"IoTBroker/Themes/TAG.Theme.CoralReef/bin/Release/netstandard2.0/Root/Themes/CoralReef/CoralReef.png", \
+	"/var/lib/temp/Root/Themes/CoralReef/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.CoralReef/bin/Release/netstandard2.0/Root/Themes/CoralReef/CoralReef.xml", \
+	"IoTBroker/Themes/TAG.Theme.CoralReef/bin/Release/netstandard2.0/Root/Themes/CoralReef/CoralReef.cssx", \
+	"IoTBroker/Themes/TAG.Theme.CoralReef/bin/Release/netstandard2.0/Root/Themes/CoralReef/CoralReef.png", \
+	"/opt/IoTGateway/Root/Themes/CoralReef/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Lighthouse/bin/Release/netstandard2.0/Root/Themes/Lighthouse/Lighthouse.xml", \
+	"IoTBroker/Themes/TAG.Theme.Lighthouse/bin/Release/netstandard2.0/Root/Themes/Lighthouse/Lighthouse.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Lighthouse/bin/Release/netstandard2.0/Root/Themes/Lighthouse/Lighthouse.png", \
+	"/var/lib/temp/Root/Themes/Lighthouse/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Lighthouse/bin/Release/netstandard2.0/Root/Themes/Lighthouse/Lighthouse.xml", \
+	"IoTBroker/Themes/TAG.Theme.Lighthouse/bin/Release/netstandard2.0/Root/Themes/Lighthouse/Lighthouse.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Lighthouse/bin/Release/netstandard2.0/Root/Themes/Lighthouse/Lighthouse.png", \
+	"/opt/IoTGateway/Root/Themes/Lighthouse/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.NorthernLights/bin/Release/netstandard2.0/Root/Themes/NorthernLights/NorthernLights.xml", \
+	"IoTBroker/Themes/TAG.Theme.NorthernLights/bin/Release/netstandard2.0/Root/Themes/NorthernLights/NorthernLights.cssx", \
+	"IoTBroker/Themes/TAG.Theme.NorthernLights/bin/Release/netstandard2.0/Root/Themes/NorthernLights/NorthernLights.png", \
+	"/var/lib/temp/Root/Themes/NorthernLights/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.NorthernLights/bin/Release/netstandard2.0/Root/Themes/NorthernLights/NorthernLights.xml", \
+	"IoTBroker/Themes/TAG.Theme.NorthernLights/bin/Release/netstandard2.0/Root/Themes/NorthernLights/NorthernLights.cssx", \
+	"IoTBroker/Themes/TAG.Theme.NorthernLights/bin/Release/netstandard2.0/Root/Themes/NorthernLights/NorthernLights.png", \
+	"/opt/IoTGateway/Root/Themes/NorthernLights/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Parchment/bin/Release/netstandard2.0/Root/Themes/Parchment/Parchment.xml", \
+	"IoTBroker/Themes/TAG.Theme.Parchment/bin/Release/netstandard2.0/Root/Themes/Parchment/Parchment.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Parchment/bin/Release/netstandard2.0/Root/Themes/Parchment/Parchment.png", \
+	"/var/lib/temp/Root/Themes/Parchment/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Parchment/bin/Release/netstandard2.0/Root/Themes/Parchment/Parchment.xml", \
+	"IoTBroker/Themes/TAG.Theme.Parchment/bin/Release/netstandard2.0/Root/Themes/Parchment/Parchment.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Parchment/bin/Release/netstandard2.0/Root/Themes/Parchment/Parchment.png", \
+	"/opt/IoTGateway/Root/Themes/Parchment/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Atlas/bin/Release/netstandard2.0/Root/Themes/Atlas/Atlas.xml", \
+	"IoTBroker/Themes/TAG.Theme.Atlas/bin/Release/netstandard2.0/Root/Themes/Atlas/Atlas.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Atlas/bin/Release/netstandard2.0/Root/Themes/Atlas/Atlas.png", \
+	"IoTBroker/Themes/TAG.Theme.Atlas/bin/Release/netstandard2.0/Root/Themes/Atlas/Contours.svg", \
+	"/var/lib/temp/Root/Themes/Atlas/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Atlas/bin/Release/netstandard2.0/Root/Themes/Atlas/Atlas.xml", \
+	"IoTBroker/Themes/TAG.Theme.Atlas/bin/Release/netstandard2.0/Root/Themes/Atlas/Atlas.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Atlas/bin/Release/netstandard2.0/Root/Themes/Atlas/Atlas.png", \
+	"IoTBroker/Themes/TAG.Theme.Atlas/bin/Release/netstandard2.0/Root/Themes/Atlas/Contours.svg", \
+	"/opt/IoTGateway/Root/Themes/Atlas/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.CircuitBoard/bin/Release/netstandard2.0/Root/Themes/CircuitBoard/CircuitBoard.xml", \
+	"IoTBroker/Themes/TAG.Theme.CircuitBoard/bin/Release/netstandard2.0/Root/Themes/CircuitBoard/CircuitBoard.cssx", \
+	"IoTBroker/Themes/TAG.Theme.CircuitBoard/bin/Release/netstandard2.0/Root/Themes/CircuitBoard/CircuitBoard.png", \
+	"IoTBroker/Themes/TAG.Theme.CircuitBoard/bin/Release/netstandard2.0/Root/Themes/CircuitBoard/Traces.svg", \
+	"/var/lib/temp/Root/Themes/CircuitBoard/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.CircuitBoard/bin/Release/netstandard2.0/Root/Themes/CircuitBoard/CircuitBoard.xml", \
+	"IoTBroker/Themes/TAG.Theme.CircuitBoard/bin/Release/netstandard2.0/Root/Themes/CircuitBoard/CircuitBoard.cssx", \
+	"IoTBroker/Themes/TAG.Theme.CircuitBoard/bin/Release/netstandard2.0/Root/Themes/CircuitBoard/CircuitBoard.png", \
+	"IoTBroker/Themes/TAG.Theme.CircuitBoard/bin/Release/netstandard2.0/Root/Themes/CircuitBoard/Traces.svg", \
+	"/opt/IoTGateway/Root/Themes/CircuitBoard/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.SpiceMarket/bin/Release/netstandard2.0/Root/Themes/SpiceMarket/SpiceMarket.xml", \
+	"IoTBroker/Themes/TAG.Theme.SpiceMarket/bin/Release/netstandard2.0/Root/Themes/SpiceMarket/SpiceMarket.cssx", \
+	"IoTBroker/Themes/TAG.Theme.SpiceMarket/bin/Release/netstandard2.0/Root/Themes/SpiceMarket/SpiceMarket.png", \
+	"/var/lib/temp/Root/Themes/SpiceMarket/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.SpiceMarket/bin/Release/netstandard2.0/Root/Themes/SpiceMarket/SpiceMarket.xml", \
+	"IoTBroker/Themes/TAG.Theme.SpiceMarket/bin/Release/netstandard2.0/Root/Themes/SpiceMarket/SpiceMarket.cssx", \
+	"IoTBroker/Themes/TAG.Theme.SpiceMarket/bin/Release/netstandard2.0/Root/Themes/SpiceMarket/SpiceMarket.png", \
+	"/opt/IoTGateway/Root/Themes/SpiceMarket/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Orchid/bin/Release/netstandard2.0/Root/Themes/Orchid/Orchid.xml", \
+	"IoTBroker/Themes/TAG.Theme.Orchid/bin/Release/netstandard2.0/Root/Themes/Orchid/Orchid.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Orchid/bin/Release/netstandard2.0/Root/Themes/Orchid/Orchid.png", \
+	"/var/lib/temp/Root/Themes/Orchid/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Orchid/bin/Release/netstandard2.0/Root/Themes/Orchid/Orchid.xml", \
+	"IoTBroker/Themes/TAG.Theme.Orchid/bin/Release/netstandard2.0/Root/Themes/Orchid/Orchid.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Orchid/bin/Release/netstandard2.0/Root/Themes/Orchid/Orchid.png", \
+	"/opt/IoTGateway/Root/Themes/Orchid/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Corkboard/bin/Release/netstandard2.0/Root/Themes/Corkboard/Corkboard.xml", \
+	"IoTBroker/Themes/TAG.Theme.Corkboard/bin/Release/netstandard2.0/Root/Themes/Corkboard/Corkboard.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Corkboard/bin/Release/netstandard2.0/Root/Themes/Corkboard/Corkboard.png", \
+	"IoTBroker/Themes/TAG.Theme.Corkboard/bin/Release/netstandard2.0/Root/Themes/Corkboard/Cork.svg", \
+	"/var/lib/temp/Root/Themes/Corkboard/"]
+
+COPY [ \
+	"IoTBroker/Themes/TAG.Theme.Corkboard/bin/Release/netstandard2.0/Root/Themes/Corkboard/Corkboard.xml", \
+	"IoTBroker/Themes/TAG.Theme.Corkboard/bin/Release/netstandard2.0/Root/Themes/Corkboard/Corkboard.cssx", \
+	"IoTBroker/Themes/TAG.Theme.Corkboard/bin/Release/netstandard2.0/Root/Themes/Corkboard/Corkboard.png", \
+	"IoTBroker/Themes/TAG.Theme.Corkboard/bin/Release/netstandard2.0/Root/Themes/Corkboard/Cork.svg", \
+	"/opt/IoTGateway/Root/Themes/Corkboard/"]
+
 RUN ["cp", "-ru", "/var/lib/temp/.", "/var/lib/IoT Gateway"]
 
 RUN ["rm", "-rf", "/var/lib/temp/"]
 
-RUN ["chmod", "+x", "/opt/IoTGateway/Waher.IoTGateway.Svc", "/opt/IoTGateway/Waher.Utility.AnalyzeClock", "/opt/IoTGateway/Waher.Utility.AnalyzeDB", "/opt/IoTGateway/Waher.Utility.Asn1ToCSharp", "/opt/IoTGateway/Waher.Utility.Csp", "/opt/IoTGateway/Waher.Utility.DeleteDB", "/opt/IoTGateway/Waher.Utility.ExStat", "/opt/IoTGateway/Waher.Utility.Extract", "/opt/IoTGateway/Waher.Utility.GenManifest", "/opt/IoTGateway/Waher.Utility.Install", "/opt/IoTGateway/Waher.Utility.Markdown", "/opt/IoTGateway/Waher.Utility.RegEx", "/opt/IoTGateway/Waher.Utility.RunScript", "/opt/IoTGateway/Waher.Utility.Sign", "/opt/IoTGateway/Waher.Utility.TextDiff", "/opt/IoTGateway/Waher.Utility.Transform", "/opt/IoTGateway/Waher.Utility.Translate", "/opt/IoTGateway/Waher.Utility.Upload"]
+RUN ["sh", "-c", "apt-get update && apt-get install -y --no-install-recommends libfontconfig1 fonts-dejavu-core && rm -rf /var/lib/apt/lists/*"]
+
+RUN ["chmod", "+x", "/opt/IoTGateway/Waher.IoTGateway.Svc", "/opt/IoTGateway/Waher.Utility.AnalyzeClock", "/opt/IoTGateway/Waher.Utility.AnalyzeDB", "/opt/IoTGateway/Waher.Utility.Asn1ToCSharp", "/opt/IoTGateway/Waher.Utility.CodeStat", "/opt/IoTGateway/Waher.Utility.Csp", "/opt/IoTGateway/Waher.Utility.DeleteDB", "/opt/IoTGateway/Waher.Utility.ExStat", "/opt/IoTGateway/Waher.Utility.Extract", "/opt/IoTGateway/Waher.Utility.GenManifest", "/opt/IoTGateway/Waher.Utility.Install", "/opt/IoTGateway/Waher.Utility.Markdown", "/opt/IoTGateway/Waher.Utility.RegEx", "/opt/IoTGateway/Waher.Utility.RunScript", "/opt/IoTGateway/Waher.Utility.Sign", "/opt/IoTGateway/Waher.Utility.TextDiff", "/opt/IoTGateway/Waher.Utility.Transform", "/opt/IoTGateway/Waher.Utility.Translate", "/opt/IoTGateway/Waher.Utility.Upload"]
 
 RUN ["/opt/IoTGateway/Waher.Utility.Install", "-m", "/opt/IoTGateway/Waher.Service.NeuroLedger.manifest", "-d", "/var/lib/IoT Gateway", "-s", "/opt/IoTGateway/Waher.IoTGateway.Svc", "-i"]
 
